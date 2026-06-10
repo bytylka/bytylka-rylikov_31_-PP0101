@@ -1,0 +1,40 @@
+/* Глобальные настройки для тёмной темы (по умолчанию) */
+.root {
+    -fx-background-color: #2D3436;
+}
+
+.root .label,
+.root .text,
+.root .tab-label {
+    -fx-text-fill: #DFE6E9;
+}
+
+/* Настройки для светлой темы */
+.light-theme {
+    -fx-background-color: #F5F6FA;
+}
+.light-theme .label,
+.light-theme .text,
+.light-theme .tab-label {
+    -fx-text-fill: #2D3436;
+}
+.text-input, .text-area, .combo-box, .date-picker .text-field {
+    -fx-control-inner-background: #1E272E;
+    -fx-text-fill: #DFE6E9 !important;
+    -fx-prompt-text-fill: #8E9BA3;
+}
+
+.light-theme .text-input,
+.light-theme .text-area,
+.light-theme .combo-box,
+.light-theme .date-picker .text-field {
+    -fx-control-inner-background: #FFFFFF;
+    -fx-text-fill: #2D3436 !important;
+    -fx-prompt-text-fill: #7F8C8D;
+}
+.slider .axis .tick-label {
+    -fx-text-fill: #DFE6E9;
+}
+.light-theme .slider .axis .tick-label {
+    -fx-text-fill: #2D3436;
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="25.0" style="-fx-background-color: #2D3436; -fx-padding: 50;"
+      xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.kyrcah.WelcomeController">
+
+    <Label text="КИНОМИР" style="-fx-font-size: 42px; -fx-font-weight: bold; -fx-text-fill: #FAB1A0;"/>
+
+    <Button text="Войти в аккаунт" onAction="#handleLogin" prefWidth="200" prefHeight="40"
+            style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+
+    <Button text="Регистрация" onAction="#handleRegister" prefWidth="200" prefHeight="40"
+            style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;"/>
+    <Button fx:id="btnGuest" text="Продолжить как гость →" onAction="#handleGuest"
+            style="-fx-background-color: transparent; -fx-text-fill: #8E9BA3; -fx-underline: true; -fx-cursor: hand;"/>
+</VBox>

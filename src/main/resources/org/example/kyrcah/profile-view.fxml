@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="15" alignment="CENTER" style="-fx-padding: 30;" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.kyrcah.ProfileController">
+    <children>
+        <HBox alignment="CENTER" spacing="20">
+            <ImageView fx:id="avatarImageView" fitWidth="180" fitHeight="180" preserveRatio="true" style="-fx-effect: dropshadow(gaussian, #FAB1A0, 25, 0.5, 0, 0);"/>
+            <Button text="Выбрать фото" onAction="#handleChooseAvatar" style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+        </HBox>
+        <TextField fx:id="fullNameField" promptText="Полное имя" prefWidth="300"/>
+        <DatePicker fx:id="birthDatePicker" prefWidth="300"/>
+        <TextField fx:id="genreField" promptText="Любимый жанр" prefWidth="300"/>
+        <TextArea fx:id="statusArea" promptText="О себе (статус)" prefHeight="120" prefWidth="300"/>
+        <TextField fx:id="avatarUrlField" promptText="URL аватара (или путь к файлу)" prefWidth="300"/>
+        <Label fx:id="reviewsCountLabel" text="Отзывов оставлено: 0" style="-fx-font-size: 15; -fx-text-fill: #FAB1A0;"/>
+        <HBox spacing="15" alignment="CENTER">
+            <Button text="Сохранить изменения" onAction="#handleSaveProfile" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-weight: bold; -fx-pref-width: 180;"/>
+            <Button text="Закрыть" onAction="#handleBack" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-pref-width: 120;"/>
+        </HBox>
+    </children>
+</VBox>
